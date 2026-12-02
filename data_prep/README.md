@@ -175,6 +175,7 @@ python data_prep/scripts/pipeline.py stats   # tables above
 | `scripts/pipeline.py` | everything above, end to end |
 | `scripts/check_analyses.py` | mechanical checks for generated analyses |
 | `scripts/assemble_dataset.py` | builds the experiment JSON (option ids, display/hidden split, evidence shuffle) |
+| `scripts/filter_ooc_cases.py` | copy of the dataset with only cases whose NC-ooc is usable (`dataset_v1_ooc15.json`) |
 | `REVIEW_LOG.md` | 20-case generation + review log |
 
 **License note:** the DetectBench repo has no license, so this branch commits only our labels and ids, not the case text.
