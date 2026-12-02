@@ -127,6 +127,12 @@ tempting wrong option and a runner-up. Majority wins; a 3-way split is broken by
 The vote winner matches the first labeling pass's `strongest_distractor` in 179 / 206. Four `main` cases have
 mean plausibility < 1.5 — worth a look before generation.
 
+## 20-case experiment dataset (Dec 2)
+
+Generated, self-reviewed and checked in 4 independent review rounds (0 major flags in the final round).
+Schema, case list, replacements, ooc availability and known issues: [`REVIEW_LOG.md`](REVIEW_LOG.md).
+Data file is gitignored (`data_prep/raw/dataset_v1.json`).
+
 ## Open questions
 
 1. **How to measure C-distorted:** the final answer is correct either way, so it needs a process measure —
@@ -167,6 +173,9 @@ python data_prep/scripts/pipeline.py stats   # tables above
 | `data/pool_roles.json` | main / filler / drop split of those ids |
 | `data/distractor_votes.jsonl` | 3-voter distractor vote for main + filler (winner, agreement, votes, runner-ups, reasons) |
 | `scripts/pipeline.py` | everything above, end to end |
+| `scripts/check_analyses.py` | mechanical checks for generated analyses |
+| `scripts/assemble_dataset.py` | builds the experiment JSON (option ids, display/hidden split, evidence shuffle) |
+| `REVIEW_LOG.md` | 20-case generation + review log |
 
 **License note:** the DetectBench repo has no license, so this branch commits only our labels and ids, not the case text.
 Ask the authors before redistributing case content.
